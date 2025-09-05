@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220">
+  <rect width="360" height="220" fill="#fff"/>
+  <g font-family="Arial" font-size="12" fill="#111">
+    <text x="20" y="20">Select the number that matches your upright hole style</text>
+  </g>
+  <g transform="translate(20,40)">
+    <rect x="0" y="0" width="70" height="70" fill="#f8f8f8" stroke="#333"/><circle cx="35" cy="35" r="18" fill="none" stroke="#333" stroke-width="4"/><text x="30" y="64">1</text>
+    <rect x="90" y="0" width="70" height="70" fill="#f8f8f8" stroke="#333"/><rect x="110" y="15" width="30" height="40" rx="8" fill="none" stroke="#333" stroke-width="4"/><text x="120" y="64">2</text>
+    <rect x="180" y="0" width="70" height="70" fill="#f8f8f8" stroke="#333"/><polygon points="215,15 235,35 215,55 195,35" fill="none" stroke="#333" stroke-width="4"/><text x="210" y="64">3</text>
+    <rect x="270" y="0" width="70" height="70" fill="#f8f8f8" stroke="#333"/><rect x="293" y="20" width="24" height="30" fill="none" stroke="#333" stroke-width="4"/><text x="300" y="64">4</text>
+    <rect x="0" y="90" width="70" height="70" fill="#f8f8f8" stroke="#333"/><path d="M15,105 Q35,80 55,105 L55,145 L15,145 Z" fill="none" stroke="#333" stroke-width="4"/><text x="30" y="154">5</text>
+    <rect x="90" y="90" width="70" height="70" fill="#f8f8f8" stroke="#333"/><polygon points="125,98 140,115 125,132 110,115" fill="none" stroke="#333" stroke-width="4"/><text x="120" y="154">6</text>
+  </g>
+</svg>
